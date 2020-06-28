@@ -1,0 +1,1 @@
+![registration_of_the_socket](https://github.com/4math/SPS/blob/develop/misc/register_component.png)
