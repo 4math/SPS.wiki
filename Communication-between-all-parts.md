@@ -1,5 +1,7 @@
 ## Interaction between backend, frontend, device and websocket-server.
 
+For the sake of simplicity our actor or user is called Oleg(one of this repository authors).
+
 In the schema it is possible to see how all parts interact together.
 These are the steps how everything works:
 * **#1** - Frontend part sends login request with username and password to API Server. 
