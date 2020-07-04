@@ -9,7 +9,7 @@ Routes are described in [routes/api.php](https://github.com/4math/SPS/blob/devel
 
     * **POST** `api/auth/register` - handles user registration into the system.
         - **Request data**:  `{ name: string, email: string, password: string }`
-        - **Response data**: `No data`
+        - **Response data**: `No data | { errors: { error1: string }, {error2: string} }`
 
     * **GET** `api/auth/refresh` - handles JWT refresh.
         - **Request data**: `No data`
@@ -47,11 +47,11 @@ user: { id: number, name: string, email: string, created_at: string(ISO Date), u
 
     * **POST** `api/measurements/add` - adds new measurement to a socket.
         - **Request data**: `{ power: number }`
-        - **Response data**: `{ state: number(0 or 1) }` ???
+        - **Response data**: `{ state: bit }`
 
     * **GET**`api/measurements/list/{id}` - shows the list of the measurements for the specific socket.
         - **Request data**: `No data`
-        - **Response data**: `` ???
+        - **Response data**: `Array of { id: number, socket_id: number, power: number, created_at: string(ISO Date), updated_at: string(ISO Date) }`
 
     * **DELETE** `api/measurements/{id}` - deletes specific measurement.
         - **Request data**: `No data`
