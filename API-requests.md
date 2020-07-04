@@ -9,7 +9,7 @@ Routes are described in [routes/api.php](https://github.com/4math/SPS/blob/devel
 
     * **POST** `api/auth/register` - handles user registration into the system.
         - **Request data**:  `{ name: string, email: string, password: string }`
-        - **Response data**: `No data | { errors: { error1: string }, {error2: string} }`
+        - **Response data**: `No data | { errors: Array of { error: string } }`
 
     * **GET** `api/auth/refresh` - handles JWT refresh.
         - **Request data**: `No data`
