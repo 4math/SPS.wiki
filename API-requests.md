@@ -1,5 +1,5 @@
 # API requests routes, header data for request and response
-Routes are described in [routes/api.php](https://github.com/4math/SPS/blob/develop/backend/routes/api.php).
+Routes are described in [routes/api.php](https://github.com/4math/SPS/blob/master/backend/routes/api.php).
 
 * `auth` routes:
 
