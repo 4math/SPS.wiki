@@ -47,7 +47,7 @@ user: { id: number, name: string, email: string, created_at: string(ISO Date), u
 
     * **POST** `api/measurements/add` - adds new measurement to a socket.
         - **Request data**: `{ power: number }`
-        - **Response data**: `{ state: bit }`
+        - **Response data**: `{ state: number(0 or 1) }`
 
     * **GET**`api/measurements/list/{id}` - shows the list of the measurements for the specific socket.
         - **Request data**: `No data`
